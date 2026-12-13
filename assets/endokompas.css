@@ -1,0 +1,207 @@
+/* EndoKompas UI - component layer (agent package v1). Source of truth: C:/Users/Michal/Desktop/code/EndoKompas/design system/styles/endokompas.css.
+   Base layer = study v2 sketches. Light scheme only. M3 roles as CSS variables on .ek.
+   Fonts: load assets/fonts/lora-inter.css and assets/fonts/material-symbols-outlined.css (offline, embedded) before this file. */
+.ph{width:100%;max-width:360px;border-radius:28px;border:1px solid #E2DFD3;background:#FFFFFB;overflow:hidden}
+.ek{--surface:#FFFFFB;--sc-lowest:#FFFFFF;--sc-low:#F9F8F3;--sc:#F8F6EB;--sc-high:#F1EFE6;--sc-highest:#EAE7DC;--on-surface:#010729;--on-sv:#4A4D66;--outline:#7A7D94;--outline-v:#E9E6DA;
+ --primary:#010729;--on-primary:#F9F7E2;--pc:#E4E3FF;--secondary:#4B45C6;--sec-c:#C4C2FF;--tertiary:#8A5200;--ter-c:#FFDA9F;--support:#9C2C73;--sup-c:#FFEBFB;
+ --brand:"Lora",Georgia,serif;--plain:"Inter",system-ui,sans-serif;
+ font-family:var(--plain);color:var(--on-surface);background:var(--surface);font-size:14px;line-height:20px;min-height:660px;display:flex;flex-direction:column;position:relative}
+.ek .ms{font-family:'Material Symbols Outlined';font-weight:normal;font-style:normal;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;direction:ltr;font-feature-settings:'liga';-webkit-font-smoothing:antialiased;font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;user-select:none;flex:none}.ek .ni.on .ms{font-variation-settings:'FILL' 1,'wght' 400,'GRAD' 0,'opsz' 24}.ek .card.row{flex-direction:row;gap:12px;align-items:flex-start}.ek [tabindex]:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}.ek p{margin:0}.ek .bd{padding:16px 24px 24px;flex:1;display:flex;flex-direction:column;gap:12px}
+.ek .dS{font:600 36px/44px var(--brand)}.ek .hM{font:600 28px/36px var(--brand);margin:0}.ek .hM.sm{margin-top:6px}.ek .hS{font:600 24px/32px var(--brand);margin:4px 0 0}.ek .tL{font:600 22px/28px var(--brand)}
+.ek .tM{font:500 16px/24px var(--plain)}.ek .tS{font:500 14px/20px var(--plain)}.ek .bL{font:400 16px/26px var(--plain)}.ek .bM{font:400 14px/20px var(--plain)}.ek .bS{font:400 12px/16px var(--plain);letter-spacing:.2px}
+.ek .lL{font:500 14px/20px var(--plain);letter-spacing:.1px}.ek .lM{font:500 12px/16px var(--plain);letter-spacing:.3px}.ek .lS{font:500 11px/16px var(--plain);letter-spacing:.3px}
+.ek .mut{color:var(--on-sv)}.ek .kick{font:500 14px/20px var(--plain);letter-spacing:.1px;color:var(--on-sv)}.ek .kick.kp{color:var(--primary)}
+.ek .btn{font:500 14px/20px var(--plain);letter-spacing:.1px;height:40px;padding:0 16px;border-radius:999px;border:0;display:inline-flex;gap:8px;align-items:center;justify-content:center;cursor:pointer;align-self:flex-start}
+.ek .btn.f{background:var(--primary);color:var(--on-primary)}.ek .btn.tn{background:var(--sec-c);color:var(--on-surface)}.ek .btn.t{background:none;color:var(--primary)}.ek .btn.o{background:none;border:1px solid var(--outline);color:var(--on-sv)}.ek .btn.wide{width:100%;margin-top:12px}
+.ek .btn:hover{box-shadow:inset 0 0 0 999px rgba(1,7,41,.08)}.ek .btn.f:hover{box-shadow:inset 0 0 0 999px rgba(249,247,226,.08)}
+.ek .card{border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:4px}.ek .card.fl{background:var(--sc-low)}.ek .card.ol{border:1px solid var(--outline-v);background:var(--surface)}
+.ek .card.nxt{background:var(--pc)}.ek .card.nxt .btn{margin-top:10px}.ek .card.ter{background:var(--ter-c)}.ek .card.sup{background:var(--sup-c);flex-direction:row;gap:12px;align-items:flex-start}.ek .card.pri{background:var(--pc)}.ek .card.pri ul{margin:4px 0 0;padding-left:18px}
+.ek .grp{margin-top:8px;color:var(--on-sv)}
+.ek .lst{list-style:none;margin:-16px 0 0;padding:0}.ek .lst li{box-sizing:border-box;display:flex;gap:16px;align-items:center;min-height:64px;padding:16px 0;border-bottom:1px solid var(--outline-v)}.ek .lst li>span:not(.ms){flex:1}.ek .lst b,.ek .lst small{display:block}.ek .lst small{color:var(--on-sv)}
+.ek .fab{position:absolute;right:24px;bottom:80px;height:56px;padding:0 20px 0 16px;border-radius:16px;border:0;background:var(--primary);color:var(--on-primary);font:500 16px/24px var(--plain);display:inline-flex;gap:12px;align-items:center;cursor:pointer}
+.ek .nb{height:64px;background:var(--sc);display:grid;grid-template-columns:repeat(4,1fr);align-items:center}.ek .ni{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--on-sv)}
+.ek .ind{width:56px;height:32px;border-radius:999px;display:grid;place-items:center}.ek .ni.on .ind{background:var(--sec-c);color:var(--on-surface)}.ek .ni.on .nl{color:var(--secondary);font-weight:600}.ek button:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}.ek .nl{font:500 12px/16px var(--plain);letter-spacing:.3px}
+.ek .tab{height:64px;display:flex;align-items:center;gap:4px;padding:0 12px}.ek .ib{width:48px;height:48px;display:grid;place-items:center;border-radius:50%}.ek .tab .tL{flex:1}.ek .tr{padding-right:12px;color:var(--on-sv)}
+.ek .acts{display:flex;gap:8px;padding:12px 24px 24px}.ek .acts .btn{align-self:auto;flex:1}
+.ek .lp{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px}.ek .lp span{height:6px;border-radius:3px;border:1px solid var(--outline)}.ek .lp span.on{background:var(--primary);border-color:var(--primary)}.ek .vscale{display:flex;flex-direction:column;gap:4px}.ek .vr{display:flex;align-items:center;gap:12px;min-height:48px;padding:4px 12px 4px 4px;border:1px solid var(--outline-v);border-radius:12px;background:var(--surface);font:400 14px/20px var(--plain);color:var(--on-surface);text-align:left;cursor:pointer}.ek .vr .vn{flex:none;width:40px;height:40px;border-radius:8px;display:grid;place-items:center;font:500 16px/1 var(--plain);border:1px solid var(--outline)}.ek .vr .vt{flex:1}.ek .vr.sel{border:2px solid var(--primary);background:var(--sc-low);font-weight:500}.ek .vr.sel .vn{border-radius:999px}.ek .vr .vc{width:20px;display:grid;place-items:center}
+
+
+.ek .doc{background:var(--sc-lowest);border:1px solid var(--outline-v);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.ek .kv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0}.ek .kv div{background:var(--sc-low);border-radius:8px;padding:8px}.ek .kv span{display:block;color:var(--on-sv)}.ek .kv b{font:500 20px/28px var(--plain);white-space:nowrap}.ek.hasfab .bd{padding-bottom:84px}
+.ek .strip{display:grid;grid-template-columns:repeat(14,1fr);gap:10px 3px}.ek .cd{height:22px;border-radius:4px;position:relative;border:1px solid var(--outline);display:grid;place-items:center;font:500 11px/1 var(--plain)}.ek .cd i,.ek .pd i{position:absolute;left:50%;bottom:-7px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--support)}
+.ek .leg{display:flex;justify-content:space-between;align-items:center;gap:8px;font:500 11px/16px var(--plain);color:var(--on-sv);margin:8px 0 4px;flex-wrap:wrap}.ek .pd{position:relative;padding-left:10px}.ek .pd i{left:2px;bottom:5px}.ek .lr{display:flex}.ek .lr span{width:15px;height:15px;font-size:9px;display:grid;place-items:center}
+.ek .q{margin:0;padding-left:18px}.ek sup{line-height:0;font-size:10px;vertical-align:6px}
+.ek .cbg{display:grid;grid-template-columns:1fr 1fr;gap:2px}.ek .cbg>span{height:40px;display:flex;gap:6px;align-items:center;justify-content:center;background:var(--sc);font:500 14px/20px var(--plain);border-radius:8px}
+.ek .cbg>span:first-child{border-radius:999px 8px 8px 999px}.ek .cbg>span:last-child{border-radius:8px 999px 999px 8px}.ek .cbg .on{background:var(--primary);color:var(--on-primary);border-radius:999px!important}
+.ek .chips{display:flex;flex-wrap:wrap;gap:8px}.ek .fc{height:32px;display:inline-flex;gap:6px;align-items:center;padding:0 16px;border:1px solid var(--outline);border-radius:999px;font:500 14px/20px var(--plain);color:var(--on-sv)}.ek .fc.on{background:var(--sec-c);border-color:var(--secondary);color:var(--on-surface);padding-left:8px}
+.ek .facts{list-style:none;margin:8px 0 0;padding:0}.ek .facts li{display:grid;grid-template-columns:1fr auto;gap:0 8px;padding:8px 0;border-top:1px solid var(--outline-v)}.ek .facts .bS{grid-column:1/3}.ek .na{color:var(--on-sv);border:1px dashed var(--outline);border-radius:4px;padding:0 6px}
+.ek .tag{display:inline-flex;height:24px;align-items:center;padding:0 10px;border-radius:999px;font:500 12px/16px var(--plain);letter-spacing:.5px}.ek .tag.ter{background:var(--ter-c)}.ek .tag.nxt{background:var(--pc);border:1px solid var(--secondary)}
+.ek .steps{list-style:none;margin:8px 0 0;padding:0}.ek .steps li{display:flex;gap:16px;position:relative;padding-bottom:22px}.ek .steps li:not(:last-child)::before{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:repeating-linear-gradient(to bottom,var(--outline) 0 8px,transparent 8px 14px)}.ek .steps .done::before{background:var(--primary)!important}
+.ek .dot{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font:500 14px/1 var(--plain);border:1.5px solid var(--outline);color:var(--on-sv);background:var(--surface)}.ek .done .dot{background:var(--sec-c);border-color:var(--secondary)}.ek .cur .dot{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+.ek .steps b,.ek .steps small{display:block}.ek .steps small{color:var(--on-sv);margin:2px 0 8px}.ek .steps li:not(.done):not(.cur) b{font-weight:400;color:var(--on-sv)}
+
+/* =====================================================================
+   Package layer (agent package v1, 2026-11-10)
+   Implementation decisions of the package, not tokens found in the sources.
+   States follow M3 (state layers 8/10/10 %, disabled 38 % content / 12 % container).
+   ===================================================================== */
+
+/* Native controls start neutral; component classes below style them. */
+.ek :where(button){font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:inherit}
+.ek :where(a){color:inherit;text-decoration:none}
+.ek :where(ul,ol){margin:0}
+
+/* App mode: a real screen instead of the 360 px documentation frame. */
+.ek.app{min-height:100vh;min-height:100dvh;max-width:480px;margin:0 auto}
+
+/* ---------- state layers (M3: hover 8 %, focus 10 %, pressed 10 %) ---------- */
+.ek .btn,.ek .fc,.ek .cbg>button,.ek .vr,.ek .ib,.ek .ni .ind,.ek .lst a{position:relative;isolation:isolate}.ek .fab{isolation:isolate}
+.ek .btn::before,.ek .fc::before,.ek .cbg>button::before,.ek .vr::before,.ek .ib::before,.ek .ni .ind::before,.ek .lst a::before,.ek .fab::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;background:currentColor;opacity:0;pointer-events:none;z-index:-1;transition:opacity .12s}
+.ek .btn:hover{box-shadow:none}
+.ek .btn:hover::before,.ek .fc:hover::before,.ek .cbg>button:hover::before,.ek .vr:hover::before,.ek .ib:hover::before,.ek .ni:hover .ind::before,.ek .lst a:hover::before,.ek .fab:hover::before{opacity:.08}
+.ek .btn:focus-visible::before,.ek .fc:focus-visible::before,.ek .cbg>button:focus-visible::before,.ek .vr:focus-visible::before,.ek .ib:focus-visible::before,.ek .ni:focus-visible .ind::before,.ek .lst a:focus-visible::before,.ek .fab:focus-visible::before{opacity:.10}
+.ek .btn:active::before,.ek .fc:active::before,.ek .cbg>button:active::before,.ek .vr:active::before,.ek .ib:active::before,.ek .ni:active .ind::before,.ek .lst a:active::before,.ek .fab:active::before{opacity:.10}
+
+/* ---------- focus ring (documented: 3 px secondary, offset 2 px) ---------- */
+.ek :is(a,button,[tabindex]):focus-visible{outline:3px solid var(--secondary);outline-offset:2px}
+.ek .lst a:focus-visible{outline-offset:-3px;border-radius:8px}
+
+/* ---------- touch targets: 48 px invisible area (M3) around 40 px / 32 px controls ---------- */
+.ek .btn::after,.ek .fc::after,.ek .cbg>button::after{content:"";position:absolute;left:0;right:0;top:50%;height:48px;transform:translateY(-50%)}
+
+/* ---------- disabled (M3: content 38 %, container 12 %) ---------- */
+.ek .btn:disabled,.ek .btn[aria-disabled="true"]{cursor:not-allowed}
+.ek .btn.f:disabled,.ek .btn.tn:disabled{background:rgba(1,7,41,.12);color:rgba(1,7,41,.38)}
+.ek .btn.t:disabled{color:rgba(1,7,41,.38)}
+.ek .btn.o:disabled{border-color:rgba(1,7,41,.12);color:rgba(1,7,41,.38)}
+.ek .fc:disabled{border-color:rgba(1,7,41,.12);color:rgba(1,7,41,.38);cursor:not-allowed}
+.ek .btn:disabled::before,.ek .fc:disabled::before{display:none}
+
+/* ---------- semantic markup for documented components ---------- */
+/* Icon button in the top app bar: <button class="ib" aria-label="Wróć"> */
+.ek .ib{color:var(--on-surface)}
+/* Navigation item as a link: <a class="ni" href="…" aria-current="page"> */
+.ek a.ni{min-height:64px;justify-content:center}
+.ek .ni[aria-current="page"] .ind{background:var(--sec-c);color:var(--on-surface)}
+.ek .ni[aria-current="page"] .nl{color:var(--secondary);font-weight:600}
+.ek .ni[aria-current="page"] .ms{font-variation-settings:'FILL' 1,'wght' 400,'GRAD' 0,'opsz' 24}
+/* Connected button group: <div class="cbg" role="radiogroup"><button role="radio" aria-checked="true"> */
+.ek .cbg>button{height:40px;display:flex;gap:6px;align-items:center;justify-content:center;background:var(--sc);color:var(--on-surface);font:500 14px/20px var(--plain);border-radius:8px}
+.ek .cbg>button:first-child{border-radius:999px 8px 8px 999px}
+.ek .cbg>button:last-child{border-radius:8px 999px 999px 8px}
+.ek .cbg>button[aria-checked="true"]{background:var(--primary);color:var(--on-primary);border-radius:999px}
+.ek .cbg>button[aria-checked="false"] .ms{display:none}
+/* Filter chip: <button class="fc" aria-pressed="true|false"> */
+.ek .fc[aria-pressed="true"]{background:var(--sec-c);border-color:var(--secondary);color:var(--on-surface);padding-left:8px}
+.ek .fc[aria-pressed="false"] .ms{display:none}
+/* Pain scale row: <button class="vr" role="radio" aria-checked> inside role="radiogroup" */
+.ek .vr[aria-checked="true"]{border:2px solid var(--primary);background:var(--sc-low);font-weight:500}
+.ek .vr[aria-checked="true"] .vn{border-radius:999px}
+.ek .vr[aria-checked="false"] .vc .ms{visibility:hidden}
+/* List rows that navigate: <li><a href="…">…</a></li> */
+.ek .lst li:has(> a){padding:0}
+.ek .lst a{box-sizing:border-box;display:flex;gap:16px;align-items:center;min-height:64px;padding:16px 0;width:100%}
+.ek .lst a>span:not(.ms){flex:1}
+/* Facts as a description list: <dl class="facts"><div><dt>…</dt><dd>…</dd><dd class="src">…</dd></div></dl> */
+.ek dl.facts{margin:8px 0 0}
+.ek dl.facts>div{display:grid;grid-template-columns:1fr auto;gap:0 8px;padding:8px 0;border-top:1px solid var(--outline-v)}
+.ek dl.facts dt{font:400 14px/20px var(--plain)}
+.ek dl.facts dd{margin:0;font:500 14px/20px var(--plain);letter-spacing:.1px}
+.ek dl.facts dd.src{grid-column:1/3;font:400 12px/16px var(--plain);letter-spacing:.2px;color:var(--on-sv)}
+/* Visually hidden text for screen readers (e.g. a table behind the day strip) */
+.ek .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+@media (prefers-reduced-motion:reduce){.ek *{transition:none!important}}
+
+/* Long labels: grow instead of overflowing (decision of the package, tested with a 27-character label) */
+.ek .btn{height:auto;min-height:40px;padding-top:10px;padding-bottom:10px;text-align:center}
+
+/* ===== v1.1 (2026-12-03): wnioski z prototypu E2, zatwierdzone przez Beatę ===== */
+
+/* Śródtytuł sekcji nad kafelkiem: <h2 class="tS grp"> stoi NAD kartą, nie w niej */
+.ek section>.grp{margin:8px 0 8px}
+
+/* Kafelek z listą przejść (.lst w karcie filled) */
+.ek .card.ls{padding:0 16px}
+.ek .card.ls .lst{margin:0}
+.ek .card.ls .lst li:last-child{border-bottom:0}
+
+/* Lista do odhaczenia: kafelek .card.fl.cl + wiersze label.ck z checkboxem */
+.ek .card.cl{gap:0;padding:0 16px}
+.ek .card.cl ul{list-style:none;margin:0;padding:0}
+.ek .card.cl li+li{border-top:1px solid var(--outline-v)}
+.ek .ck{box-sizing:border-box;display:flex;gap:12px;align-items:flex-start;min-height:48px;padding:16px 0;cursor:pointer;font:400 16px/24px var(--plain);color:var(--on-surface)}
+.ek .ck input{appearance:none;-webkit-appearance:none;flex:none;width:20px;height:20px;margin:2px 0 0;border:2px solid var(--on-sv);border-radius:4px;background:var(--surface);display:grid;place-items:center;cursor:pointer}
+.ek .ck input:checked{background:var(--primary);border-color:var(--primary)}
+.ek .ck input:checked::after{content:"";width:5px;height:10px;border:solid var(--on-primary);border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
+.ek .ck input:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}
+.ek .ck:hover input:not(:checked){box-shadow:0 0 0 8px rgba(1,7,41,.08)}
+
+/* Karta artykułu: materiał edukacyjny, odróżniony od narzędzi konturem, tagami, tytułem Lorą i źródłem */
+.ek .art-list{display:flex;flex-direction:column;gap:12px}
+.ek a.art{color:var(--on-surface);text-decoration:none;gap:6px;position:relative;isolation:isolate;overflow:hidden}
+.ek a.art h2,.ek a.art h3{margin:0}
+.ek a.art .src-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}
+.ek a.art::before{content:"";position:absolute;inset:0;background:var(--on-surface);opacity:0;pointer-events:none;z-index:-1}
+.ek a.art:hover::before{opacity:.08}
+.ek a.art:active::before{opacity:.10}
+.ek a.art:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}
+
+/* Tagi informacyjne (nieklikalne chipy): rodzaj treści i metadane */
+.ek .tags{display:flex;flex-wrap:wrap;gap:8px}
+.ek .tag{gap:4px;color:var(--on-surface)}
+.ek .tag.cat{background:var(--sup-c)}
+.ek .tag.meta{background:var(--pc)}
+
+/* Górny pasek przepływu bez strzałki (nawigacja przyciskami Wróć / Dalej w .acts) */
+.ek .tab.flow{padding-left:24px}
+
+/* Nagłówek aplikacji na ekranie najwyższego poziomu: nazwa + Powiadomienia i Profil (v1.1, 2026-12-03) */
+.ek .tab.home{padding:0 16px 0 24px}
+.ek .tab.home .tL{color:var(--secondary)}
+.ek .tab.home .tr{display:flex;gap:8px;padding-right:0}
+.ek .tab.home .ib{width:40px;height:40px;background:var(--pc)}
+.ek .tab.home .ib::after{content:"";position:absolute;inset:-4px;border-radius:50%}
+
+/* Nagłówek przepływu: nadtytuł zadania + Zamknij → Dziś; pod spodem tytuł kroku jako h1; postęp pokazuje sam .lp (v1.1, 2026-12-03) */
+.ek .fh{padding:16px 12px 0 24px}
+.ek .fh .row{display:flex;align-items:center;gap:8px}
+.ek .fh .row .grp{flex:1;margin:0}
+.ek .fh .row .ib{margin:-14px 0}
+.ek .fh h1{margin:4px 12px 0 0}
+.ek .fh+.bd>.lp:first-child{margin-bottom:12px}
+
+/* Karta ośrodka: miasto (nadtytuł), nazwa (Title Medium), fakty Adres / Telefon / E-mail; brak w źródle = „Brak danych” (v1.1, 2026-12-03) */
+.ek .fac-sec{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.ek .fac-sec>h2{margin:0}
+.ek .fac-list{display:flex;flex-direction:column;gap:12px}
+.ek .card.fac h3{margin:0}
+.ek .card.fac dl.facts{margin:8px 0 0}
+.ek .card.fac dl.facts>div{padding:12px 0;grid-template-columns:1fr;gap:2px}
+.ek .card.fac dl.facts dt{color:var(--on-sv)}
+.ek .card.fac dl.facts dd{overflow-wrap:anywhere}
+.ek .card.fac dl.facts dd.na{justify-self:start}
+.ek .card.fac .src{margin:8px 0 0}
+.ek .card.fac>dl.facts:first-child{margin:0}
+.ek .card.fac>dl.facts:first-child>div:first-child{border-top:0;padding-top:0}
+.ek .card.fac dd a{color:var(--secondary);text-decoration:underline;text-underline-offset:2px}
+
+/* v1.1 · Nagłówek zakładki (Wiedza i kolejne ekrany głównych zakładek): tytuł na środku, akcje w kółkach jak na Dziś */
+.ek .tab.sect{display:grid;grid-template-columns:1fr auto 1fr;padding:0 16px 0 24px}
+.ek .tab.sect h1{grid-column:2;margin:0;text-align:center}
+.ek .tab.sect .tr{grid-column:3;justify-self:end;display:flex;gap:8px;padding-right:0}
+.ek .tab.sect .ib{width:40px;height:40px;background:var(--pc)}
+.ek .tab.sect .ib::after{content:"";position:absolute;inset:-4px;border-radius:50%}
+
+/* v1.1 · Kategorie (kółka jak „stories”): poziomo przewijany rząd kółek z ikoną i podpisem, na górze ekranu zakładki */
+.ek .stories{display:flex;gap:12px;overflow-x:auto;list-style:none;margin:0 -24px;padding:0 24px 4px;scroll-snap-type:x proximity;scroll-padding:0 24px;scrollbar-width:none}
+.ek .stories::-webkit-scrollbar{display:none}
+.ek .stories li{flex:none}
+.ek .story{width:76px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0;border:0;background:none;cursor:pointer;scroll-snap-align:start;font:500 12px/16px var(--plain);color:var(--on-surface);text-align:center}
+.ek .story .ring{box-sizing:border-box;width:68px;height:68px;display:grid;place-items:center;border-radius:50%;border:2px solid var(--secondary);padding:3px;background:var(--pc);background-clip:content-box;color:var(--secondary)}
+.ek .story:focus-visible{outline:none}
+.ek .story:focus-visible .ring{outline:3px solid var(--secondary);outline-offset:2px}
+
+/* v1.1 · Większy odstęp między sekcjami ekranu: 24 px od końca sekcji do następnego bloku (12 px gap + 12 px) */
+.ek .bd>section+*{margin-top:12px}

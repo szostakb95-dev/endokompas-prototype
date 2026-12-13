@@ -1,0 +1,36 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>EndoKompas – Dziś</title>
+<link rel="stylesheet" href="assets/fonts/lora-inter.css"><link rel="stylesheet" href="assets/fonts/material-symbols-outlined.css"><link rel="stylesheet" href="assets/endokompas.css">
+<style>body{margin:0;background:#FFFFFB}</style></head>
+<body><!-- Dziś – stan pierwszego uruchomienia. Przeniesione z super-brain/3-Projects/endokompas/prototypes/2026-11-09-dzis-nowa-osoba/ i przebudowane na design system v1 (Material Symbols, nawigacja z linków).
+Punkt startowy prototypu E2. Kafelek „Przygotuj się do wizyty” = narzędzia (lista z ikonami); pod nim „Wiedza o diagnostyce” = materiały edukacyjne jako karty tekstowe (wariant B wybrany przez Beatę 2026-12-03) (decyzje Beaty 2026-12-03: bez kafelka wsparcia, bez raportu, bez osobnego ekranu Przygotowanie). Dzienniczek, specjaliści, „Dodaj wpis”, powiadomienia i profil nie mają jeszcze ekranów. U góry nazwa aplikacji zamiast daty (decyzja Beaty 2026-12-03). Czas czytania: liczba słów artykułu (154 i 168) / 200 słów na minutę, w górę = 1 min. -->
+<main class="ek app">
+<header class="tab home"><span class="tL">EndoKompas</span><span class="tr"><button type="button" class="ib" aria-label="Powiadomienia"><span class="ms" style="font-size:24px" aria-hidden="true">notifications</span></button><button type="button" class="ib" aria-label="Profil"><span class="ms" style="font-size:24px" aria-hidden="true">person</span></button></span></header>
+<div class="bd">
+<h1 class="hM">Dobrze, że jesteś. Od czego zaczniemy? <span aria-hidden="true">💜</span></h1>
+<section aria-labelledby="diary-h">
+<h2 class="tS grp" id="diary-h">Twój dzienniczek</h2>
+<div class="card fl nxt"><p class="tM">Dodaj pierwszy wpis</p><p class="bM">Zapisuj ból i miesiączkę na bieżąco. Na wizycie pokażesz lekarzowi, jak objawy zmieniają się w czasie, zamiast odtwarzać je z pamięci.</p><button type="button" class="btn f"><span class="ms" style="font-size:18px" aria-hidden="true">add</span> Dodaj wpis</button></div>
+</section>
+<section aria-labelledby="start-h">
+<h2 class="tS grp" id="start-h">Przygotuj się do wizyty</h2>
+<div class="card fl ls">
+<ul class="lst">
+  <li><a href="checklista.html"><span class="ms" style="font-size:24px;color:var(--secondary)" aria-hidden="true">check</span><span><b class="tM">Checklista przed wizytą</b><small class="bM">Co zabrać i czego się spodziewać</small></span><span class="ms" style="font-size:18px;color:var(--on-sv)" aria-hidden="true">chevron_right</span></a></li>
+  <li><a href="pytania.html"><span class="ms" style="font-size:24px;color:var(--secondary)" aria-hidden="true">chat_bubble</span><span><b class="tM">Pytania do lekarza</b><small class="bM">Gotowe pytania na wizytę</small></span><span class="ms" style="font-size:18px;color:var(--on-sv)" aria-hidden="true">chevron_right</span></a></li>
+  <li><a href="sciezka-nfz.html"><span class="ms" style="font-size:24px;color:var(--secondary)" aria-hidden="true">route</span><span><b class="tM">Ścieżka NFZ krok po kroku</b><small class="bM">Od ginekologa do ośrodka KOS-endo</small></span><span class="ms" style="font-size:18px;color:var(--on-sv)" aria-hidden="true">chevron_right</span></a></li>
+</ul>
+</div>
+</section>
+<section aria-labelledby="edu-h">
+<h2 class="tS grp" id="edu-h">Wybrane dla Ciebie <span aria-hidden="true">💜</span></h2>
+<div class="art-list">
+  <a class="card ol art" href="artykul-usg.html"><span class="tags"><span class="tag meta"><span class="ms" style="font-size:14px" aria-hidden="true">menu_book</span>1 min</span><span class="tag cat">Diagnostyka</span></span><h3 class="tL">USG i rezonans w diagnostyce endometriozy</h3><span class="bM">Wynik bez zmian nie wyklucza endometriozy.</span><span class="src-row"><small class="bS mut">Źródło: wytyczne ESHRE 2022</small></span></a>
+  <a class="card ol art" href="artykul-laparoskopia.html"><span class="tags"><span class="tag meta"><span class="ms" style="font-size:14px" aria-hidden="true">menu_book</span>1 min</span><span class="tag cat">Diagnostyka</span></span><h3 class="tL">Czy laparoskopia to jedyna metoda diagnozy?</h3><span class="bM">Wytyczne z 2022 roku nie traktują już laparoskopii jako jedynego „złotego standardu”.</span><span class="src-row"><small class="bS mut">Źródło: wytyczne ESHRE 2022</small></span></a>
+</div>
+</section>
+</div>
+<nav class="nb" aria-label="Nawigacja"><a class="ni" href="index.html" aria-current="page"><span class="ind"><span class="ms" style="font-size:24px" aria-hidden="true">home</span></span><span class="nl">Dziś</span></a><a class="ni" aria-disabled="true"><span class="ind"><span class="ms" style="font-size:24px" aria-hidden="true">menu_book</span></span><span class="nl">Dzienniczek</span></a><a class="ni" aria-disabled="true"><span class="ind"><span class="ms" style="font-size:24px" aria-hidden="true">location_on</span></span><span class="nl">Specjaliści</span></a><a class="ni" href="wiedza.html"><span class="ind"><span class="ms" style="font-size:24px" aria-hidden="true">lightbulb</span></span><span class="nl">Wiedza</span></a></nav>
+</main>
+</body></html>
