@@ -205,3 +205,6 @@
 
 /* v1.1 · Większy odstęp między sekcjami ekranu: 24 px od końca sekcji do następnego bloku (12 px gap + 12 px) */
 .ek .bd>section+*{margin-top:12px}
+
+/* Prototyp E2 · Dolne menu zawsze widoczne przy przewijaniu (przyklejone do dołu ekranu) */
+.ek.app>.nb{position:sticky;bottom:0;z-index:10;border-top:1px solid var(--outline-v)}
