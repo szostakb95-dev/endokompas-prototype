@@ -7,7 +7,7 @@ Statyczny HTML zbudowany z `../design system/`. Ten folder jest katalogiem głó
 - Szkice treści: `.../experiments/materials.md`
 - Link, zrzuty i notatki: `super-brain/3-Projects/endokompas/prototypes/2026-12-03-e2-checklista-i-sciezka-nfz/`
 
-Prototyp tylko pokazuje treści i nie zbiera danych.
+Prototyp nie ma formularzy wysyłanych na serwer. Od 2026-12-15 ma PostHog (analityka i nagrania sesji, `assets/posthog.js`).
 
 Adres: https://endokompas-prototype-x79b.vercel.app/
 
@@ -32,7 +32,7 @@ Jeśli któryś krok się nie uda, nie wysyłaj linku osobom badanym i przejdź 
 
 ## Jak zauważamy błędy
 
-Prototyp celowo nie ma analityki ani zbierania błędów (nie zbiera danych). Problemy wychodzą na dwa sposoby:
+Od 2026-12-15 prototyp wysyła zdarzenia i nagrania sesji do PostHoga (projekt „Default project”, region US, bez identyfikacji osób, pola maskowane). Poza tym problemy wychodzą na dwa sposoby:
 
 - prowadząca notuje w notatce z sesji, co nie zadziałało (ekran, krok, telefon i przeglądarka), bez danych osoby badanej;
 - Vercel pokazuje stan każdego wdrożenia (Deployments) i wysyła e-mail, gdy wdrożenie się nie uda.
